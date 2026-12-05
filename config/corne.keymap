@@ -207,6 +207,15 @@
         };
     };
 
+
+    conditional_layers {
+        compatible = "zmk,conditional-layers";
+        tri_layer {
+            if-layers = <1 3>;
+            then-layer = <4>;
+        };
+    };
+
     // -------------------------------------------------------------------------
     // KEYMAP
     // -------------------------------------------------------------------------
@@ -236,14 +245,14 @@
             bindings = <
    &trans   &kp BSPC      &msc MOVE_Y(10)  &kp RET      &msc MOVE_Y(-10)  &kp DEL                       &select_line    &kp N7  &kp N8 &kp N9  &kp LS(N0)   &trans
    &trans   &kp TAB       &kp LC(LEFT)     &kp UP       &shft_lc_right LSHIFT LC(RIGHT)    &kp LS(N8)   &kp LS(N9)      &kp N4  &kp N5 &kp N6  &trans      &trans
-   &trans   &kp HOME      &kp LEFT         &kp DOWN     &kp RIGHT         &kp END                       &kp LCTRL       &kp N1  &kp N2 &kp N3  &kp LS(N0)   &trans
-                                           &kp C_AC_BACK &trans           &kp SPACE                     &trans          &trans  &kp N0
+   &trans   &trans      &kp LEFT         &kp DOWN     &kp RIGHT         &kp END                       &kp LCTRL       &kp N1  &kp N2 &kp N3  &kp LS(N0)   &trans
+                                           &kp C_AC_BACK &trans           &trans                     &trans          &trans  &kp N0
             >;
         };
 
         raise_layer {
 // -----------------------------------------------------------------------------------------
-// | XXXX |     |     |     |     |     |   |  ?  |  &  |  *  |  (  |  +  | XXXX |
+// | XXXX |     |     |     |     |     |   |  ?  |  &  |  *  |    |  +  | XXXX |
 // | XXXX |     |     |     |     |     |   |  -  |  $  |  %  |  ^  | DEL | XXXX |
 // | XXXX |     |     |     |     |     |   |  _  |  !  |  @  |  #  |  +  | XXXX |
 //                    | GUI |     | SPC |   | ENT |     | ALT |
@@ -264,8 +273,23 @@
             bindings = <
    &trans      &trans      &trans      &trans     &trans    &kp LC(T)          &kp QUESTION &kp F7    &kp F8       &kp F9   &kp F10         &trans
    &trans      &kp LC(A)   &kp LC(S)   &trans     &kp LC(F) &kp C_AC_SEARCH    &kp MINUS    &kp F4    &kp F5       &kp F6   &kp F11         &trans
-   &trans      &kp LC(X)   &kp LC(C)   &kp LC(V)  &trans    &trans             &kp UNDER    &kp F1    &kp F2       &kp F3   &kp F12         &trans
-                              &kp LGUI &trans   &kp SPACE &kp RET              &trans    &kp RALT
+   &trans      &trans      &kp LC(C)   &kp LC(V)  &trans    &trans             &kp UNDER    &kp F1    &kp F2       &kp F3   &kp F12         &trans
+                              &kp LGUI &trans   &kp SPACE   &trans              &trans    &kp RALT
+            >;
+        };
+
+
+tri_layer {     // Layer 4
+// -----------------------------------------------------------------------------------------
+// | XXXX |     |     |     |     |     |   |     |     |     |     |     | XXXX |
+// | XXXX |     |     |     |     |     |   |     |     |     |     |     | XXXX |
+// | XXXX |     |     |     |     |     |   |     |     |     |     |     | XXXX |
+//                    |     |     |     |   |     |     |     |
+            bindings = <
+   &trans   &trans   &trans   &trans   &trans   &trans            &trans   &trans   &trans   &trans   &trans   &trans
+   &trans   &trans   &trans   &kp G    &trans   &trans            &trans   &trans   &trans   &trans   &trans   &trans
+   &trans   &trans   &trans   &trans   &trans   &trans            &trans   &trans   &trans   &trans   &trans   &trans
+                              &trans   &trans   &trans            &trans   &trans   &trans
             >;
         };
     }; 
