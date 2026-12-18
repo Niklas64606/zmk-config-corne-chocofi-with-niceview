@@ -207,6 +207,14 @@
         };
     };
 
+        // Lower layer: W + E (held) -> Win (LGUI)
+        combo_lower_gui {
+            timeout-ms = <50>;
+            key-positions = <2 3>;
+            layers = <1>;
+            bindings = <&kp LGUI>;
+        };
+
 
     conditional_layers {
         compatible = "zmk,conditional-layers";
