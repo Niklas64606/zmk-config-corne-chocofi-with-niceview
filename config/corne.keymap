@@ -294,9 +294,9 @@ tri_layer {     // Layer 4
 // | XXXX |     |     |     |     |     |   |     |     |     |     |     | XXXX |
 //                    |     |     |     |   |     |     |     |
             bindings = <
-   &trans   &trans   &trans            &trans        &kp LA(F4)            &trans      &trans   &trans   &trans   &trans   &trans   &trans
-   &trans   &trans   &kp LS(LG(LEFT))  &kp LG(UP)    &kp LS(LG(RIGHT)) &trans      &trans   &trans   &trans   &trans   &trans   &trans
-   &trans   &trans   &kp LG(LEFT)      &kp LG(DOWN)  &kp LG(RIGHT)     &trans      &trans   &trans   &trans   &trans   &trans   &trans  
+   &trans   &kp PSCRN &trans            &trans        &kp LA(F4)            &trans      &trans   &trans   &trans   &trans   &trans   &trans
+   &trans   &trans    &kp LS(LG(LEFT))  &kp LG(UP)    &kp LS(LG(RIGHT)) &trans      &trans   &trans   &trans   &trans   &trans   &trans
+   &trans   &trans    &kp LG(LEFT)      &kp LG(DOWN)  &kp LG(RIGHT)     &trans      &trans   &trans   &trans   &trans   &trans   &trans  
                               &trans   &trans   &trans                             &trans   &trans   &trans
             >;
         };
