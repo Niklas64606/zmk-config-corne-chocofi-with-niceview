@@ -239,7 +239,7 @@
             bindings = <
    &trans   &kp Q         &kp W         &kp E        &kp R        &kp T                     &kp Y      &kp U         &kp I          &kp O        &kp P                  &trans
    &trans   &hml LSHIFT A &kp S         &hml LCTRL D &kp F        &kp G                     &kp H      &kp J         &kp K          &kp L        &kp SEMI               &trans
-   &trans   &lt_z 3 Z     &hml LALT X   &kp C         &kp V        &kp B                     &kp N      &kp M         &kp COMMA      &kp DOT      &kp BSLH               &trans
+   &trans   &lt_z 3 Z     &hml LALT X   &kp C         &kp V        &kp B                     &kp N      &kp M         &kp COMMA      &kp DOT      &lt 5 BSLH               &trans
                                         &kp LGUI     &kp SPACE    &mo 1                     &kp LSHIFT &kp BSPC      &mo 2
             >;
         };
@@ -294,10 +294,24 @@ tri_layer {     // Layer 4
 // | XXXX |     |     |     |     |     |   |     |     |     |     |     | XXXX |
 //                    |     |     |     |   |     |     |     |
             bindings = <
-   &trans   &trans   &trans            &trans        &trans            &trans      &trans   &trans   &trans   &trans   &trans   &trans
+   &trans   &trans   &trans            &trans        &kp LA(F4)            &trans      &trans   &trans   &trans   &trans   &trans   &trans
    &trans   &trans   &kp LS(LG(LEFT))  &kp LG(UP)    &kp LS(LG(RIGHT)) &trans      &trans   &trans   &trans   &trans   &trans   &trans
    &trans   &trans   &kp LG(LEFT)      &kp LG(DOWN)  &kp LG(RIGHT)     &trans      &trans   &trans   &trans   &trans   &trans   &trans  
                               &trans   &trans   &trans                             &trans   &trans   &trans
+            >;
+        };
+
+        media_layer {     // Layer 5
+// -----------------------------------------------------------------------------------------
+// | XXXX |     |     |     |     |     |   |     |     |     |     |     | XXXX |
+// | XXXX |     |     |     |     |     |   |     |     |     |     |     | XXXX |
+// | XXXX |     |     |     |     |     |   |     |     |     |     |(held)| XXXX |
+//                    |     |     |     |   |     |VOL- |VOL+ |
+            bindings = <
+   &trans   &trans   &trans   &trans   &trans   &trans      &trans   &trans   &trans   &trans   &trans   &trans
+   &trans   &trans   &trans   &trans   &trans   &trans      &trans   &trans   &trans   &trans   &trans   &trans
+   &trans   &trans   &trans   &trans   &trans   &trans      &trans   &trans   &trans   &trans   &trans   &trans
+                              &trans   &trans   &trans      &trans   &kp C_VOL_DN   &kp C_VOL_UP
             >;
         };
     }; 
