@@ -205,7 +205,6 @@
             key-positions = <28 15 4 31 20 7>;
             bindings = <&kp LS(RBKT)>;
         };
-    };
 
         // Lower layer: W + E (held) -> Win (LGUI)
         combo_lower_gui {
@@ -214,6 +213,16 @@
             layers = <1>;
             bindings = <&kp LGUI>;
         };
+
+        // F11
+        combo_F11 {
+            timeout-ms = <50>;
+            key-positions = <33 34>;
+            bindings = <&kp F11>;
+        };
+    };
+
+
 
 
     conditional_layers {
